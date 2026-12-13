@@ -17,3 +17,5 @@
 
 — a  soul searching for a reason to live.
 <img src="778244a0cca6eee9d157b6add1330d05.gif" width="400">
+
+      終わらない物語。
